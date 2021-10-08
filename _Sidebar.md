@@ -1,1 +1,5 @@
 # Custom sidebar
+
+* Item one
+* Item two
+* Item three
